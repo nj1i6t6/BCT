@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>專用3D乳房CT作為診斷工具的潛在作用：綜述及早期臨床案例 (擴充版)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .sticky-nav {
+            position: -webkit-sticky;
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .card-hover {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 3px;
+            background-color: #a0aec0;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1.5px;
+        }
+        .timeline-item {
+            position: relative;
+            width: 50%;
+            margin-bottom: 2.5rem;
+        }
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            padding-right: 2.5rem;
+            text-align: right;
+        }
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 2.5rem;
+            text-align: left;
+        }
+        .timeline-dot {
+            content: '';
+            position: absolute;
+            width: 1.25rem;
+            height: 1.25rem;
+            background-color: white;
+            border: 4px solid #764ba2;
+            border-radius: 50%;
+            top: 0.25rem;
+            z-index: 1;
+        }
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -0.625rem;
+        }
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -0.625rem;
+        }
+        .timeline-content {
+            background-color: #f7fafc;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            position: relative;
+        }
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            content: " ";
+            position: absolute;
+            top: 0.75rem;
+            right: -0.75rem;
+            border-top: 0.75rem solid transparent;
+            border-bottom: 0.75rem solid transparent;
+            border-left: 0.75rem solid #f7fafc;
+        }
+        .timeline-item:nth-child(even) .timeline-content::after {
+            content: " ";
+            position: absolute;
+            top: 0.75rem;
+            left: -0.75rem;
+            border-top: 0.75rem solid transparent;
+            border-bottom: 0.75rem solid transparent;
+            border-right: 0.75rem solid #f7fafc;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="hero-gradient text-white shadow-lg">
+        <div class="container mx-auto px-6 py-20 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 section-title">專用3D乳房CT作為診斷工具的潛在作用</h1>
+            <p class="text-lg md:text-2xl mb-3">一份全面的綜述與早期臨床案例深度剖析</p>
+            <p class="text-sm text-gray-300">資料來源: O'Connell AM, Karellas A, Vedantham S. The potential role of dedicated 3D breast CT as a diagnostic tool. Breast J. 2014.</p>
+        </div>
+    </header>
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky-nav bg-white/90 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center items-center h-16">
+                <div class="flex space-x-2 md:space-x-6 overflow-x-auto pb-2 text-sm md:text-base">
+                    <a href="#intro" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">前言</a>
+                    <a href="#challenges" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">現行挑戰</a>
+                    <a href="#breast-ct" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">技術詳解</a>
+                    <a href="#role" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">發展角色</a>
+                    <a href="#cases" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">臨床案例</a>
+                    <a href="#timeline" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">發展歷程</a>
+                    <a href="#dose" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">輻射劑量</a>
+                    <a href="#summary" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">總結展望</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Section 1: Introduction -->
+        <section id="intro" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">1. 前言：在乳癌診斷的迷霧中尋求光明</h2>
+            <div class="bg-white p-8 rounded-lg shadow-xl space-y-6">
+                <p class="text-lg">乳房X光攝影（Mammography）作為超過三十年的黃金標準，在乳癌篩檢中功不可沒。然而，其二維成像的本質性限制，使得乳腺組織相互重疊，常形成診斷上的「迷霧」。這不僅可能遮蔽早期、微小的惡性病灶，也可能產生誤導性的假陽性影像，尤其在乳腺組織緻密的女性中，這一挑戰更為嚴峻。</p>
+                <h3 class="text-2xl font-semibold text-indigo-800 pt-4">現有輔助工具的權衡與取捨</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="border-l-4 border-indigo-300 pl-4">
+                        <h4 class="font-bold">全乳超音波 (Whole Breast US)</h4>
+                        <p class="text-gray-700">能發現額外癌症，但伴隨而來的是更高的假陽性率和更長的檢查時間，且高度依賴操作者的技術。</p>
+                    </div>
+                    <div class="border-l-4 border-purple-300 pl-4">
+                        <h4 class="font-bold">對比劑增強MRI (Contrast-enhanced MRI)</h4>
+                        <p class="text-gray-700">擁有最高的敏感度，但特異性較低，成本高昂，且需要靜脈注射顯影劑，不適用於所有患者。</p>
+                    </div>
+                    <div class="border-l-4 border-pink-300 pl-4">
+                        <h4 class="font-bold">斷層合成攝影 (Tomosynthesis)</h4>
+                        <p class="text-gray-700">能有效減少組織重疊，提高癌症檢出率，但它仍是「偽3D」，無法完全消除切片外的偽影。</p>
+                    </div>
+                </div>
+                <p class="text-lg pt-4">正因如此，臨床上迫切需要一種能提供<strong class="text-indigo-700">無壓縮、真3D、高對比、高解析度</strong>影像的新工具。專用3D乳房電腦斷層掃描（Dedicated Breast CT）應運而生，它承諾撥開組織重疊的迷霧，以最真實的三維視角呈現乳房解剖結構，為乳癌的精準診斷開啟了全新的可能性。</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Challenges in Current Practice -->
+        <section id="challenges" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">2. 現行乳房攝影面臨的雙重困境</h2>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg card-hover">
+                    <h3 class="text-2xl font-bold mb-4 text-indigo-800">困境一：疼痛的壓迫與失真的解剖</h3>
+                    <p class="text-gray-700 mb-4">為了獲得清晰影像，傳統乳房攝影必須對乳房施加強力壓迫。這不僅是許多女性畏懼檢查的主因，更重要的是，它將一個複雜的三維結構「壓扁」成二維平面，喪失了組織間寶貴的空間相互關係，而這些資訊對於術前規劃至關重要。</p>
+                    <div class="mt-4 bg-indigo-50 p-4 rounded-md">
+                        <p class="font-semibold text-indigo-900">專用乳房CT的突破：無壓迫成像，保留了乳房最原始、真實的三維解剖結構，同時極大提升了患者的舒適度。</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg card-hover">
+                    <h3 class="text-2xl font-bold mb-4 text-indigo-800">困境二：緻密乳房的「白色風暴」</h3>
+                    <p class="text-gray-700 mb-4">緻密型乳房在X光片上呈現大片白色，與同樣呈現白色的腫瘤難以區分。數據驚人地顯示：</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 pl-4 mb-4">
+                        <li>Kolb等人的研究指出，乳房X光攝影對脂肪型乳房的癌症檢出率為<strong class="text-red-600">98%</strong>，但在緻密型乳房中驟降至<strong class="text-red-600">48%</strong>。</li>
+                        <li>約有<strong class="text-red-600">25%</strong>的篩檢召回（recall）歸因於正常的組織重疊。</li>
+                    </ul>
+                    <div class="mt-4 bg-indigo-50 p-4 rounded-md">
+                        <p class="font-semibold text-indigo-900">專用乳房CT的突破：通過360度掃描完全消除組織重疊，從根本上解決了緻密型乳房的診斷難題，有望顯著提升軟組織異常的檢出率。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Dedicated Breast CT Technology -->
+        <section id="breast-ct" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">3. 深入探索：專用乳房CT技術核心</h2>
+            <div class="bg-white p-8 rounded-lg shadow-xl">
+                <div class="grid md:grid-cols-5 gap-8 items-center">
+                    <div class="md:col-span-3 space-y-4">
+                        <h3 class="text-2xl font-bold mb-2 text-indigo-800">錐形束CT：快速、全面的數據採集</h3>
+                        <p>專用乳房CT的核心是錐形束電腦斷層掃描（CBCT）技術。患者俯臥，乳房自然懸垂，掃描系統在<strong class="text-indigo-600">短短10秒內</strong>完成360度旋轉掃描。這一設計不僅實現了無壓迫的舒適檢查，更重要的是，它一次性獲取了重建完整三維影像所需的全部數據。</p>
+                        
+                        <h4 class="text-xl font-semibold pt-4">Koning系統關鍵技術參數：</h4>
+                        <ul class="list-none space-y-2 pl-2">
+                            <li><strong class="w-28 inline-block">X光射源:</strong> 固定管電壓 49 kVp，可調管電流 50-200 mA。</li>
+                            <li><strong class="w-28 inline-block">焦點大小:</strong> 標稱 0.3 mm，確保影像清晰度。</li>
+                            <li><strong class="w-28 inline-block">偵測器:</strong> 採用非晶矽平板偵測器（a-Si FPD），像素間距0.194mm。</li>
+                            <li><strong class="w-28 inline-block">影像解析度:</strong> 透過2x2像素合併（binned mode），形成0.388mm的有效像素，在旋轉中心處的有效體素大小為<strong class="text-indigo-600">0.274 mm</strong>。原則上可達0.137mm的全解析度，但受限於現有數據傳輸速率。</li>
+                        </ul>
+                         <p class="text-sm text-gray-600 pt-2">這項技術在影像解析度和掃描速度之間取得了絕佳平衡，為臨床應用奠定了堅實基礎。</p>
+                    </div>
+                    <div class="md:col-span-2 text-center">
+                        <img src="https://i.imgur.com/2mK1g4J.png" alt="乳房CT掃描及受試者體位示意圖" class="rounded-lg shadow-md mx-auto" onerror="this.onerror=null;this.src='https://placehold.co/500x250/e2e8f0/4a5568?text=示意圖載入失敗';">
+                        <p class="mt-2 text-sm text-gray-600">圖1. 患者採俯臥位，乳房在無壓迫狀態下進行掃描。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 4: Developing Role of Breast CT -->
+        <section id="role" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 section-title">4. 精準定位：乳房CT在臨床的角色與比較</h2>
+            <div class="space-y-10">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-indigo-800">乳房CT vs. 斷層合成：真3D與偽3D的對決</h3>
+                    <div class="grid md:grid-cols-2 gap-8 divide-x divide-gray-200">
+                        <div class="pr-8">
+                            <h4 class="font-bold text-lg mb-2">斷層合成 (Tomosynthesis)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li><strong>成像原理:</strong> 有限角度掃描，部分組織重疊仍存在。</li>
+                                <li><strong>影像品質:</strong> 切片分離能力(SSP)較差，解析度不對稱，常見切片外偽影。</li>
+                                <li><strong>臨床實務:</strong> 擺位與傳統攝影相似，技術人員易上手。</li>
+                            </ul>
+                        </div>
+                        <div class="pl-8">
+                            <h4 class="font-bold text-lg mb-2">專用乳房CT</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li><strong>成像原理:</strong> 360度掃描，完全消除組織重疊。</li>
+                                <li><strong>影像品質:</strong> 恆定且優越的SSP，產生近乎各向同性的真3D影像。</li>
+                                <li><strong>臨床實務:</strong> 需專用檢查床，擺位需額外訓練以完整包含腋窩區域。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-indigo-800">乳房CT vs. MRI：高解析度與高成本的權衡</h3>
+                     <div class="grid md:grid-cols-2 gap-8 divide-x divide-gray-200">
+                        <div class="pr-8">
+                            <h4 class="font-bold text-lg mb-2">乳房磁振造影 (MRI)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li><strong>檢查流程:</strong> 時間長（約40分鐘），流程繁瑣。</li>
+                                <li><strong>適用性:</strong> 成本高昂，有植入物、幽閉恐懼症等禁忌。</li>
+                                <li><strong>影像特性:</strong> 功能性成像，敏感度極高但空間解析度相對較低。</li>
+                            </ul>
+                        </div>
+                        <div class="pl-8">
+                            <h4 class="font-bold text-lg mb-2">專用乳房CT</h4>
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li><strong>檢查流程:</strong> 極速掃描（10秒），高效便捷。</li>
+                                <li><strong>適用性:</strong> 成本較低，可作為MRI受限時的絕佳替代方案。</li>
+                                <li><strong>影像特性:</strong> 解剖學成像，空間解析度遠優於MRI。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-center text-indigo-800">對比劑增強乳房CT (CE-BCT)：未來的潛力股</h3>
+                    <p class="text-center max-w-4xl mx-auto text-lg">注射對比劑後，CE-BCT能結合解剖與功能資訊，清晰顯示腫瘤的血流供應特徵。早期研究顯示，CE-BCT的癌症檢出率高達<strong class="text-indigo-600">94%</strong>（相比之下乳房攝影為77%）。憑藉其超高空間解析度和快速成像的優勢，CE-BCT在評估疾病範圍、偵測隱匿性多發病灶、監測治療反應等方面，展現出<strong class="text-indigo-600">媲美甚至超越MRI的巨大潛力</strong>，儘管這仍需更多大規模研究來證實。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Clinical Cases -->
+        <section id="cases" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">5. 臨床實證：來自前線的案例剖析</h2>
+            <p class="text-center text-lg max-w-3xl mx-auto mb-10">以下精選案例，直觀地展示了專用乳房CT在解決臨床實際問題中的強大能力。</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover flex flex-col">
+                    <img src="https://i.imgur.com/uR1E3gV.jpeg" alt="案例：軟組織異常" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x224/e2e8f0/4a5568?text=圖3';">
+                    <div class="p-6 flex-grow">
+                        <h4 class="font-bold text-lg mb-2">案例1：清晰呈現毛刺狀腫塊 (圖3)</h4>
+                        <p class="text-gray-700 text-sm">乳房X光片僅見小範圍不對稱，但乳房CT清晰呈現一個7mm的<strong class="text-red-600">毛刺狀腫塊</strong>，病理證實為浸潤性乳管癌。凸顯其在軟組織病灶上的優越性。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover flex flex-col">
+                    <img src="https://i.imgur.com/8Fk7uU1.jpeg" alt="案例：微鈣化" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x224/e2e8f0/4a5568?text=圖4';">
+                    <div class="p-6 flex-grow">
+                        <h4 class="font-bold text-lg mb-2">案例2：3D視角下的微鈣化 (圖4)</h4>
+                        <p class="text-gray-700 text-sm">乳房CT的MIP重組圖清晰顯示了一小簇鈣化，其三維分布形態為診斷提供了更多線索。病理證實為<strong class="text-red-600">高級別原位癌(DCIS)</strong>。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover flex flex-col">
+                    <img src="https://i.imgur.com/Y3UoIeS.jpeg" alt="案例：對比劑增強" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x224/e2e8f0/4a5568?text=圖6';">
+                    <div class="p-6 flex-grow">
+                        <h4 class="font-bold text-lg mb-2">案例3：對比劑辨別良惡性 (圖6)</h4>
+                        <p class="text-gray-700 text-sm">45歲緻密乳房患者的可觸及腫塊在X光片上不可見。乳房CT不僅清楚勾勒其輪廓，注射對比劑後更顯示出典型的良性強化特徵，證實為<strong class="text-green-600">纖維腺瘤</strong>。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover flex flex-col">
+                    <img src="https://i.imgur.com/w1u2E8i.jpeg" alt="案例：評估疾病範圍" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x224/e2e8f0/4a5568?text=圖7';">
+                    <div class="p-6 flex-grow">
+                        <h4 class="font-bold text-lg mb-2">案例4：超越MRI的解析度 (圖7)</h4>
+                        <p class="text-gray-700 text-sm">在極緻密乳房中，CE-BCT對不規則腫瘤邊緣的描繪比MRI<strong class="text-indigo-600">更為清晰銳利</strong>，準確評估了腫瘤侵犯整個象限，與術後病理完美對應。</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden card-hover flex flex-col">
+                    <img src="https://i.imgur.com/R0iR7qg.jpeg" alt="案例：監測化療反應" class="w-full h-56 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x224/e2e8f0/4a5568?text=圖8';">
+                    <div class="p-6 flex-grow">
+                        <h4 class="font-bold text-lg mb-2">案例5：量化新輔助化療反應 (圖8)</h4>
+                        <p class="text-gray-700 text-sm">通過CT精確測量，腫瘤體積從化療前的<strong class="text-blue-600">61.7 cm³</strong>，在治療中期即顯著縮小至<strong class="text-blue-600">8.4 cm³</strong>。這證明了乳房CT在客觀、量化評估療效方面的巨大價值。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Technology Timeline -->
+        <section id="timeline" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 section-title">6. Koning Breast CT 技術發展里程碑</h2>
+            <div class="relative max-w-4xl mx-auto">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="font-bold text-xl mb-1">2006</h3>
+                            <p class="text-gray-700">設計並啟動首個KBCT原型機的臨床試驗，首次將真正的三維、各向同性斷層掃描影像引入乳房成像領域。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="font-bold text-xl mb-1">2012</h3>
+                            <p class="text-gray-700">獲得歐盟CE標誌認證，為在歐洲的臨床應用鋪平了道路。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="font-bold text-xl mb-1">2017</h3>
+                            <p class="text-gray-700">其商業化版本獲得美國食品藥物管理局（FDA）的批准，是乳房CT發展的重大突破。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="font-bold text-xl mb-1">2018</h3>
+                            <p class="text-gray-700">獲得中國國家藥品監督管理局（CFDA）批准，並陸續在加拿大、新加坡、澳洲等地獲得監管批准。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="font-bold text-xl mb-1">2020</h3>
+                            <p class="text-gray-700">美國醫學會（AMA）授權專用的乳房CT CPT代碼，用於診斷性檢查，標誌著其在臨床上的價值被廣泛認可。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Radiation Dose -->
+        <section id="dose" class="mb-20 fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">7. 輻射劑量：安全性與有效性的平衡</h2>
+            <div class="bg-indigo-100 p-8 rounded-lg shadow-lg max-w-4xl mx-auto">
+                <p class="text-lg text-indigo-900 leading-relaxed">輻射安全是任何X光檢查的核心考量。針對專用乳房CT的研究表明，其輻射劑量控制在一個非常合理的範圍內：</p>
+                <ul class="list-disc list-inside space-y-3 mt-4 text-indigo-800">
+                    <li>其平均乳腺劑量（AGD）的下限與一次標準的<strong class="font-semibold">雙視圖篩檢性乳房X光攝影</strong>（約1.6-2.5 mGy）大致相當。</li>
+                    <li>其AGD中位數約等於4-5次乳房X光攝影視圖，這與一次完整的<strong class="font-semibold">「診斷性」乳房X光攝影檢查</strong>（平均包含4.53個視圖）的總劑量在同一水平。</li>
+                    <li>與傳統攝影相比，乳房CT的劑量在乳腺組織內的<strong class="font-semibold">分佈更為均勻</strong>。</li>
+                </ul>
+                <p class="mt-4 text-lg text-indigo-900">結論是，乳房CT在提供巨大診斷價值的同時，其輻射劑量與現行的診斷性檢查相當。隨著偵測器和影像重建技術的持續優化，未來劑量仍有大幅降低的空間。</p>
+            </div>
+        </section>
+
+        <!-- Section 8: Summary -->
+        <section id="summary" class="fade-in">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 section-title">8. 總結與未來展望</h2>
+            <div class="bg-white p-10 rounded-lg shadow-xl">
+                 <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div class="space-y-5">
+                        <h3 class="text-2xl font-bold text-indigo-800">結論：乳房影像學的典範轉移</h3>
+                        <p>專用3D乳房CT不僅僅是現有技術的改良，它代表了一種根本性的<strong class="text-indigo-600">典範轉移</strong>。它透過提供無壓迫、真3D、高對比的影像，從根源上解決了傳統乳房攝影在緻密乳房和組織重疊方面的核心挑戰。其在提升病灶可視性、增加診斷信心、改善患者體驗方面的潛力已在早期臨床研究中得到證實。</p>
+                        <h3 class="text-2xl font-bold text-indigo-800 pt-4">未來展望：多面向的臨床核心工具</h3>
+                        <p>展望未來，專用乳房CT有望在乳房影像學中扮演多重關鍵角色：</p>
+                        <ul class="list-check text-gray-700 space-y-2 pl-2">
+                          <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span>作為<strong class="text-gray-900">問題解決者</strong>，對傳統攝影中的可疑發現進行精準的診斷性評估。</span></li>
+                          <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span>在對比劑增強模式下，成為<strong class="text-gray-900">術前分期和療效監測</strong>的有力工具。</span></li>
+                          <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span>為<strong class="text-gray-900">緻密型乳房女性</strong>提供一種更有效的輔助篩檢選擇。</span></li>
+                        </ul>
+                        <p class="pt-2">隨著技術的普及和更多臨床數據的積累，專用乳房CT必將在乳癌的早期發現、精準診斷和個人化治療中，佔據不可或缺的一席之地。</p>
+                    </div>
+                    <div class="p-4">
+                        <img src="https://i.imgur.com/g0t6FzW.png" alt="Koning Vera 3D breast imaging device" class="rounded-lg shadow-md" onerror="this.onerror=null;this.src='https://placehold.co/600x400/e2e8f0/4a5568?text=Koning Vera';">
+                        <p class="text-center mt-2 text-sm text-gray-600">Koning Vera - 革命性的3D乳房影像設備，已在多國獲准使用。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-16">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2025 專用3D乳房CT技術報告 (擴充版). 網頁內容根據提供之簡報製作。</p>
+            <p class="text-xs text-gray-400 mt-2">此網頁僅供學術報告與展示用途。</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            document.querySelectorAll('.fade-in').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+
+</body>
+</html>
