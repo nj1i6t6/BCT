@@ -3,135 +3,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>專用3D乳房CT作為診斷工具的潛在作用：綜述及早期臨床案例 (擴充版)</title>
+    <title>領頭羊博士 - 陳氏表示法完整 ERD</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', 'Noto Sans TC', sans-serif;
-            scroll-behavior: smooth;
-        }
-        .section-title {
-            font-family: 'Noto Sans TC', sans-serif;
-        }
-        .hero-gradient {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        }
-        .sticky-nav {
-            position: -webkit-sticky;
-            position: sticky;
-            top: 0;
-            z-index: 50;
-        }
-        .card-hover {
-            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-        }
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-        .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        .timeline::before {
-            content: '';
-            position: absolute;
-            width: 3px;
-            background-color: #a0aec0;
-            top: 0;
-            bottom: 0;
-            left: 50%;
-            margin-left: -1.5px;
-        }
-        .timeline-item {
-            position: relative;
-            width: 50%;
-            margin-bottom: 2.5rem;
-        }
-        .timeline-item:nth-child(odd) {
-            left: 0;
-            padding-right: 2.5rem;
-            text-align: right;
-        }
-        .timeline-item:nth-child(even) {
-            left: 50%;
-            padding-left: 2.5rem;
-            text-align: left;
-        }
-        .timeline-dot {
-            content: '';
-            position: absolute;
-            width: 1.25rem;
-            height: 1.25rem;
-            background-color: white;
-            border: 4px solid #764ba2;
-            border-radius: 50%;
-            top: 0.25rem;
-            z-index: 1;
-        }
-        .timeline-item:nth-child(odd) .timeline-dot {
-            right: -0.625rem;
-        }
-        .timeline-item:nth-child(even) .timeline-dot {
-            left: -0.625rem;
-        }
-        .timeline-content {
-            background-color: #f7fafc;
-            padding: 1.5rem;
-            border-radius: 0.5rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            position: relative;
-        }
-        .timeline-item:nth-child(odd) .timeline-content::after {
-            content: " ";
-            position: absolute;
-            top: 0.75rem;
-            right: -0.75rem;
-            border-top: 0.75rem solid transparent;
-            border-bottom: 0.75rem solid transparent;
-            border-left: 0.75rem solid #f7fafc;
-        }
-        .timeline-item:nth-child(even) .timeline-content::after {
-            content: " ";
-            position: absolute;
-            top: 0.75rem;
-            left: -0.75rem;
-            border-top: 0.75rem solid transparent;
-            border-bottom: 0.75rem solid transparent;
-            border-right: 0.75rem solid #f7fafc;
-        }
-    </style>
 </head>
-<body class="bg-gray-100 text-gray-800">
+<body class="bg-gray-900 text-white min-h-screen p-6">
+<h1 class="text-3xl font-bold text-center mb-6">領頭羊博士 - 陳氏表示法 ERD（完整版）</h1>
 
-    <!-- Header -->
-    <header class="hero-gradient text-white shadow-lg">
-        <div class="container mx-auto px-6 py-20 text-center">
-            <h1 class="text-4xl md:text-6xl font-bold mb-4 section-title">專用3D乳房CT作為診斷工具的潛在作用</h1>
-            <p class="text-lg md:text-2xl mb-3">一份全面的綜述與早期臨床案例深度剖析</p>
-            <p class="text-sm text-gray-300">資料來源: O'Connell AM, Karellas A, Vedantham S. The potential role of dedicated 3D breast CT as a diagnostic tool. Breast J. 2014.</p>
-        </div>
-    </header>
+<div class="mermaid bg-gray-800 p-4 rounded-xl overflow-auto">
 
-    <!-- Sticky Navigation -->
-    <nav class="sticky-nav bg-white/90 backdrop-blur-md shadow-md">
-        <div class="container mx-auto px-6">
-            <div class="flex justify-center items-center h-16">
-                <div class="flex space-x-2 md:space-x-6 overflow-x-auto pb-2 text-sm md:text-base">
-                    <a href="#intro" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">前言</a>
-                    <a href="#challenges" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">現行挑戰</a>
-                    <a href="#breast-ct" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">技術詳解</a>
-                    <a href="#role" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">發展角色</a>
-                    <a href="#cases" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">臨床案例</a>
-                    <a href="#timeline" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">發展歷程</a>
-                    <a href="#dose" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">輻射劑量</a>
-                    <a href="#summary" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">總結展望</a>
+flowchart TB
+    %% ====================================
+    %% 共用 Class 樣式
+    %% ====================================
+    classDef entity fill:#1e40af,stroke:#93c5fd,stroke-width:2px,color:#fff;
+    classDef relation fill:#78350f,stroke:#fcd34d,stroke-width:2px,color:#fff;
+    classDef attribute fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#fff;
+
+    %% ====================================
+    %% User
+    %% ====================================
+    User(["User"]):::entity
+    User_id((id)):::attribute
+    User_username((username)):::attribute
+    User_pass((password_hash)):::attribute
+    User --- User_id
+    User --- User_username
+    User --- User_pass
+
+    %% ====================================
+    %% Sheep
+    %% ====================================
+    Sheep(["Sheep"]):::entity
+    Sheep_id((id)):::attribute
+    Sheep_user_id((user_id)):::attribute
+    Sheep_Ear((EarNum)):::attribute
+    Sheep_Birth((BirthDate)):::attribute
+    Sheep_Sex((Sex)):::attribute
+    Sheep_Breed((Breed)):::attribute
+    Sheep_Weight((Body_Weight_kg)):::attribute
+    Sheep_Age((Age_Months)):::attribute
+    Sheep_notes((agent_notes)):::attribute
+    Sheep --- Sheep_id
+    Sheep --- Sheep_user_id
+    Sheep --- Sheep_Ear
+    Sheep --- Sheep_Birth
+    Sheep --- Sheep_Sex
+    Sheep --- Sheep_Breed
+    Sheep --- Sheep_Weight
+    Sheep --- Sheep_Age
+    Sheep --- Sheep_notes
+
+    %% ====================================
+    %% SheepEvent
+    %% ====================================
+    SheepEvent(["SheepEvent"]):::entity
+    SE_id((id)):::attribute
+    SE_uid((user_id)):::attribute
+    SE_sid((sheep_id)):::attribute
+    SE_date((event_date)):::attribute
+    SE_type((event_type)):::attribute
+    SE_med((medication)):::attribute
+    SE_with((withdrawal_days)):::attribute
+    SheepEvent --- SE_id
+    SheepEvent --- SE_uid
+    SheepEvent --- SE_sid
+    SheepEvent --- SE_date
+    SheepEvent --- SE_type
+    SheepEvent --- SE_med
+    SheepEvent --- SE_with
+
+    %% ====================================
+    %% SheepHistoricalData
+    %% ====================================
+    SHD(["SheepHistoricalData"]):::entity
+    SHD_id((id)):::attribute
+    SHD_sid((sheep_id)):::attribute
+    SHD_uid((user_id)):::attribute
+    SHD_rdate((record_date)):::attribute
+    SHD_rtype((record_type)):::attribute
+    SHD_val((value)):::attribute
+    SHD --- SHD_id
+    SHD --- SHD_sid
+    SHD --- SHD_uid
+    SHD --- SHD_rdate
+    SHD --- SHD_rtype
+    SHD --- SHD_val
+
+    %% ====================================
+    %% CostEntry
+    %% ====================================
+    Cost(["CostEntry"]):::entity
+    Cost_id((id)):::attribute
+    Cost_uid((user_id)):::attribute
+    Cost_sid((sheep_id)):::attribute
+    Cost_time((recorded_at)):::attribute
+    Cost_cat((category)):::attribute
+    Cost_amt((amount)):::attribute
+    Cost_breed((breed)):::attribute
+    Cost_age((age_months)):::attribute
+    Cost --- Cost_id
+    Cost --- Cost_uid
+    Cost --- Cost_sid
+    Cost --- Cost_time
+    Cost --- Cost_cat
+    Cost --- Cost_amt
+    Cost --- Cost_breed
+    Cost --- Cost_age
+
+    %% ====================================
+    %% RevenueEntry
+    %% ====================================
+    Rev(["RevenueEntry"]):::entity
+    Rev_id((id)):::attribute
+    Rev_uid((user_id)):::attribute
+    Rev_sid((sheep_id)):::attribute
+    Rev_time((recorded_at)):::attribute
+    Rev_cat((category)):::attribute
+    Rev_amt((amount)):::attribute
+    Rev_breed((breed)):::attribute
+    Rev_age((age_months)):::attribute
+    Rev --- Rev_id
+    Rev --- Rev_uid
+    Rev --- Rev_sid
+    Rev --- Rev_time
+    Rev --- Rev_cat
+    Rev --- Rev_amt
+    Rev --- Rev_breed
+    Rev --- Rev_age
+
+    %% ====================================
+    %% ProductBatch
+    %% ====================================
+    Batch(["ProductBatch"]):::entity
+    Batch_id((id)):::attribute
+    Batch_uid((user_id)):::attribute
+    Batch_num((batch_number)):::attribute
+    Batch_name((product_name)):::attribute
+    Batch_story((origin_story)):::attribute
+    Batch_pub((is_public)):::attribute
+    Batch --- Batch_id
+    Batch --- Batch_uid
+    Batch --- Batch_num
+    Batch --- Batch_name
+    Batch --- Batch_story
+    Batch --- Batch_pub
+
+    %% ====================================
+    %% ProcessingStep
+    %% ====================================
+    Step(["ProcessingStep"]):::entity
+    Step_id((id)):::attribute
+    Step_bid((batch_id)):::attribute
+    Step_title((title)):::attribute
+    Step_desc((description)):::attribute
+    Step_seq((sequence_order)):::attribute
+    Step --- Step_id
+    Step --- Step_bid
+    Step --- Step_title
+    Step --- Step_desc
+    Step --- Step_seq
+
+    %% ====================================
+    %% BatchSheepAssociation
+    %% ====================================
+    BSA(["BatchSheepAssociation"]):::entity
+    BSA_id((id)):::attribute
+    BSA_bid((batch_id)):::attribute
+    BSA_sid((sheep_id)):::attribute
+    BSA_type((contribution_type)):::attribute
+    BSA_qty((quantity)):::attribute
+    BSA --- BSA_id
+    BSA --- BSA_bid
+    BSA --- BSA_sid
+    BSA --- BSA_type
+    BSA --- BSA_qty
+
+    %% ====================================
+    %% VerifiableLog
+    %% ====================================
+    Log(["VerifiableLog"]):::entity
+    Log_id((id)):::attribute
+    Log_et((entity_type)):::attribute
+    Log_eid((entity_id)):::attribute
+    Log_data((event_data)):::attribute
+    Log_prev((previous_hash)):::attribute
+    Log_cur((current_hash)):::attribute
+    Log --- Log_id
+    Log --- Log_et
+    Log --- Log_eid
+    Log --- Log_data
+    Log --- Log_prev
+    Log --- Log_cur
+
+    %% ====================================
+    %% IotDevice
+    %% ====================================
+    Dev(["IotDevice"]):::entity
+    Dev_id((id)):::attribute
+    Dev_uid((user_id)):::attribute
+    Dev_name((name)):::attribute
+    Dev_type((device_type)):::attribute
+    Dev_cat((category)):::attribute
+    Dev_key((api_key_digest)):::attribute
+    Dev --- Dev_id
+    Dev --- Dev_uid
+    Dev --- Dev_name
+    Dev --- Dev_type
+    Dev --- Dev_cat
+    Dev --- Dev_key
+
+    %% ====================================
+    %% SensorReading
+    %% ====================================
+    Read(["SensorReading"]):::entity
+    Read_id((id)):::attribute
+    Read_did((device_id)):::attribute
+    Read_data((data)):::attribute
+    Read_time((created_at)):::attribute
+    Read --- Read_id
+    Read --- Read_did
+    Read --- Read_data
+    Read --- Read_time
+
+    %% ====================================
+    %% AutomationRule
+    %% ====================================
+    Rule(["AutomationRule"]):::entity
+    Rule_id((id)):::attribute
+    Rule_uid((user_id)):::attribute
+    Rule_trig((trigger_source_device_id)):::attribute
+    Rule_tgt((action_target_device_id)):::attribute
+    Rule_cond((trigger_condition)):::attribute
+    Rule_cmd((action_command)):::attribute
+    Rule_en((is_enabled)):::attribute
+    Rule --- Rule_id
+    Rule --- Rule_uid
+    Rule --- Rule_trig
+    Rule --- Rule_tgt
+    Rule --- Rule_cond
+    Rule --- Rule_cmd
+    Rule --- Rule_en
+
+    %% ====================================
+    %% DeviceControlLog
+    %% ====================================
+    DCL(["DeviceControlLog"]):::entity
+    DCL_id((id)):::attribute
+    DCL_rid((rule_id)):::attribute
+    DCL_did((target_device_id)):::attribute
+    DCL_cmd((command)):::attribute
+    DCL_status((status)):::attribute
+    DCL --- DCL_id
+    DCL --- DCL_rid
+    DCL --- DCL_did
+    DCL --- DCL_cmd
+    DCL --- DCL_status
+
+    %% ====================================
+    %% EventTypeOption
+    %% ====================================
+    EType(["EventTypeOption"]):::entity
+    EType_id((id)):::attribute
+    EType_uid((user_id)):::attribute
+    EType_name((name)):::attribute
+    EType --- EType_id
+    EType --- EType_uid
+    EType --- EType_name
+
+    %% ====================================
+    %% EventDescriptionOption
+    %% ====================================
+    EDesc(["EventDescriptionOption"]):::entity
+    EDesc_id((id)):::attribute
+    EDesc_uid((user_id)):::attribute
+    EDesc_type((event_type_option_id)):::attribute
+    EDesc_desc((description)):::attribute
+    EDesc --- EDesc_id
+    EDesc --- EDesc_uid
+    EDesc --- EDesc_type
+    EDesc --- EDesc_desc
+
+    %% ====================================
+    %% ChatHistory
+    %% ====================================
+    Chat(["ChatHistory"]):::entity
+    Chat_id((id)):::attribute
+    Chat_uid((user_id)):::attribute
+    Chat_sid((session_id)):::attribute
+    Chat_role((role)):::attribute
+    Chat_content((content)):::attribute
+    Chat --- Chat_id
+    Chat --- Chat_uid
+    Chat --- Chat_sid
+    Chat --- Chat_role
+    Chat --- Chat_content
+
+    %% ====================================
+    %% Relationship 定義（菱形）
+    %% ====================================
+    R_UserSheep{{"擁有"}}:::relation
+    User --- R_UserSheep --- Sheep
+
+    R_UserEvent{{"擁有"}}:::relation
+    User --- R_UserEvent --- SheepEvent
+
+    R_UserSHD{{"擁有"}}:::relation
+    User --- R_UserSHD --- SHD
+
+    R_SheepEvent{{"發生"}}:::relation
+    Sheep --- R_SheepEvent --- SheepEvent
+
+    R_SheepSHD{{"具有"}}:::relation
+    Sheep --- R_SheepSHD --- SHD
+
+    R_CostSheep{{"成本來源"}}:::relation
+    Sheep --- R_CostSheep --- Cost
+
+    R_RevSheep{{"收益來源"}}:::relation
+    Sheep --- R_RevSheep --- Rev
+
+    R_UserBatch{{"建立"}}:::relation
+    User --- R_UserBatch --- Batch
+
+    R_BatchStep{{"包含"}}:::relation
+    Batch --- R_BatchStep --- Step
+
+    R_BatchSheep{{"貢獻"}}:::relation
+    Batch --- R_BatchSheep --- BSA
+    Sheep --- R_BatchSheep
+
+    R_UserDev{{"擁有"}}:::relation
+    User --- R_UserDev --- Dev
+
+    R_DevRead{{"產生"}}:::relation
+    Dev --- R_DevRead --- Read
+
+    R_DevRuleTrig{{"觸發"}}:::relation
+    Dev --- R_DevRuleTrig --- Rule
+
+    R_DevRuleTgt{{"目標"}}:::relation
+    Dev --- R_DevRuleTgt --- Rule
+
+    R_RuleLog{{"執行"}}:::relation
+    Rule --- R_RuleLog --- DCL
+
+    R_UserEType{{"建立"}}:::relation
+    User --- R_UserEType --- EType
+
+    R_ETypeDesc{{"描述"}}:::relation
+    EType --- R_ETypeDesc --- EDesc
+
+    R_UserChat{{"擁有"}}:::relation
+    User --- R_UserChat --- Chat
+
+</div>
+
+<script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.js";
+    mermaid.initialize({ startOnLoad: true, theme: "dark" });
+</script>
+
+</body>
+</html>                    <a href="#summary" class="text-gray-600 hover:text-indigo-600 transition duration-300 px-3 py-2 rounded-md font-medium">總結展望</a>
                 </div>
             </div>
         </div>
@@ -426,3 +659,4 @@
 
 </body>
 </html>
+
